@@ -1,0 +1,11 @@
+# Configuration du dataset pour la détection de cristaux
+path: data  # chemin relatif au dataset
+train: images  # dossier d'entraînement (relatif à 'path')
+val: images    # dossier de validation (relatif à 'path')
+
+# Classes
+names:
+  0: cristal
+
+# Nombre de classes
+nc: 1
